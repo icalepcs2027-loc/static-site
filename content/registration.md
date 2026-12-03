@@ -23,7 +23,7 @@ Dates are shown in Japan Standard Time (JST). Please also refer to [Key Dates](/
 
 Price: **JPY 80,000**
 
-Student fee: **JPY 10,000**
+Student fee: **JPY 20,000**
 
 Full delegate registration includes:
 
@@ -36,15 +36,15 @@ Full delegate registration includes:
 
 Price: **JPY 100,000**
 
-Student fee: **JPY 20,000**
+Student fee: **JPY 30,000**
 
 Includes the same full delegate package as Early Registration.
 
 ### Late Registration
 
-Price: **JPY 110,000**
+Price: **JPY 120,000**
 
-Student fee: **JPY 30,000**
+Student fee: **JPY 40,000**
 
 Includes the same full delegate package as Early Registration, **except for the conference banquet**.
 
@@ -52,7 +52,7 @@ Includes the same full delegate package as Early Registration, **except for the 
 
 Price: **JPY 20,000**
 
-One accompanying person may be added per delegate. Companion registration includes:
+Only one accompanying person can be added. Companion registration includes:
 
 - The welcome reception.
 - The conference banquet.
