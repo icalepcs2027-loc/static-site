@@ -25,6 +25,9 @@
 
 <!-- Custom CSS -->
 <link rel="stylesheet" href="{{ `css/style.css` | relURL }}">
+{{ if .HasShortcode "photo-gallery" }}
+<link rel="stylesheet" href="{{ `css/photo-gallery.css` | relURL }}">
+{{ end }}
 
 {{ if .Site.Params.text_style }}
 <style>

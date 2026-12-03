@@ -7,6 +7,12 @@ Mito is a historic city with sites associated with the Tokugawa family and tradi
 
 # About Mito
 
+{{< photo-gallery >}}
+![Plum blossoms in Mito](../../img/sightseeing/mito1.jpg)
+![A festival procession in Mito](../../img/sightseeing/mito2.jpg)
+![Fireworks over Mito](../../img/sightseeing/mito3.jpg)
+{{< /photo-gallery >}}
+
 Mito is the capital of Ibaraki Prefecture. During the Edo period (1603–1868), Japan was governed by a warrior government headed by the shogun. The Mito Tokugawa family, which ruled Mito, was a branch of the family that supplied successive shoguns. The city developed around their castle.
 
 Tokugawa Mitsukuni, the second lord of Mito, is known as “Mito Komon.” Television period dramas based on him are widely known in Japan. He is also popularly said to have been the first person in Japan to eat ramen.[^ramen-history]
@@ -21,6 +27,12 @@ Kairakuen Garden and the Mito Castle Ruins are each about a 30-minute walk from 
 
 ## Kairakuen Garden
 
+{{< photo-gallery >}}
+![Kairakuen's plum groves and Kobuntei](../../img/sightseeing/kairakuen1.jpg)
+![A bridge and Kobuntei at Kairakuen](../../img/sightseeing/kairakuen2.jpg)
+![A statue near Kairakuen surrounded by autumn foliage](../../img/sightseeing/kairakuen3.jpg)
+{{< /photo-gallery >}}
+
 Kairakuen is a garden established by Tokugawa Nariaki in 1842. It is one of Japan's best-known gardens, particularly famous for its plum groves. Unfortunately, the conference in October falls outside the plum blossom season.
 
 The garden also has bamboo groves and cedar woods. Kobuntei, a traditional Japanese building, offers views of Lake Senba.
@@ -32,6 +44,10 @@ If you have more time, consider a walk around the neighboring Tokiwa Shrine or L
 - **Official website:** [Kairakuen Garden](https://ibaraki-kairakuen.jp/)
 
 ## Art Tower Mito
+
+{{< photo-gallery >}}
+![Art Tower Mito's illuminated tower at night](../../img/sightseeing/arttower.jpg)
+{{< /photo-gallery >}}
 
 Art Tower Mito is a cultural complex adjacent to Mito Civic Center, the conference venue. It has a concert hall, a theater, and a contemporary art gallery, hosting concerts, plays, and exhibitions.
 
@@ -46,6 +62,10 @@ Check the official website for exhibition and performance schedules.
 ## Mito Castle Ruins
 
 The Mito Castle Ruins occupy the site of the Mito Tokugawa family's castle. No castle keep or palace remains, but visitors can see gates, turrets, earthworks, and moats. Nearby is [Kodokan](https://kodokan-ibaraki.jp/guide/), a school where samurai studied academic subjects and martial arts.
+
+{{< photo-gallery >}}
+![Kodokan buildings and plum blossoms](../../img/sightseeing/koudoukan.jpg)
+{{< /photo-gallery >}}
 
 - **From Mito Civic Center:** About 25–30 minutes on foot to the Otemon Gate area. Alternatively, take a bus toward Mito Station from “Izumi-cho 1-chome,” then walk about 10 minutes from the station's north exit.
 - **From Mito Station:** About 10 minutes on foot from the north exit to Otemon Gate. See [Mito City's Otemon Gate guide (Japanese)](https://www.city.mito.lg.jp/site/education/5371.html).
@@ -77,6 +97,26 @@ Popular souvenirs include Mito's traditional sweets **Mito no Ume** and **Yoshiw
 
 **Suifu chochin** are traditional lanterns made from washi paper stretched over a bamboo frame. “Suifu” is another name for Mito. In addition to lanterns for festivals, makers produce designs for indoor lighting.
 
+# Trips Beyond Mito
+
+## Oarai
+
+{{< photo-gallery >}}
+![Kamiiso no Torii on Oarai's coast at sunrise](../../img/sightseeing/oarai1.jpg)
+![A sea turtle and schooling fish at Aqua World Oarai](../../img/sightseeing/oarai2.jpg)
+![Seafood stalls at a market in Oarai](../../img/sightseeing/oarai3.jpg)
+{{< /photo-gallery >}}
+
+Oarai is a coastal town near Mito, with an aquarium, a seaside shrine, beaches, and seafood restaurants. It is a nearby option for a half-day or full-day trip.
+
+- **[Aqua World Ibaraki Prefectural Oarai Aquarium](https://www.aquaworld-oarai.com/):** A seaside aquarium known for its shark collection, with exhibits including jellyfish and schooling fish.
+- **[Oarai Isosaki Shrine](https://www.oarai-isosakijinja.net/):** A Shinto shrine overlooking the Pacific Ocean. Its Kamiiso no Torii gate stands on coastal rocks and is one of Oarai's best-known sights.
+- **Coast and seafood:** Walk along the coast or stop for a seafood meal near the fishing port. See the [Oarai Tourism Association's official guide](https://www.oarai-info.jp/) for local attractions and restaurants.
+
+**From Mito:** Take the Kashima Rinkai Railway's Oarai-Kashima Line from Mito Station to Oarai Station, about **15 minutes**. From there, the **Umimachi Line sightseeing-route bus** takes about **15 minutes to Oarai Isosaki Shrine** or **20 minutes to the aquarium**. The attractions are some distance from the station, so allow time for the local bus or a taxi.
+
+Check the [train timetable](https://www.rintetsu.co.jp/timetable), [shrine access guide](https://www.oarai-isosakijinja.net/annnai/), and [aquarium access guide](https://www.aquaworld-oarai.com/guide/access-train/) for current services. Bus journey times do not include waiting time.
+
 # More Tourism Information
 
 The following official websites provide information on attractions, restaurants, and seasonal highlights in Mito.
@@ -85,7 +125,6 @@ The following official websites provide information on attractions, restaurants,
 - [Mito Tourism and Convention Association (Japanese)](https://mitokoumon.com/): Local attractions, events, and tourist maps.
 
 Before visiting, check each attraction's official website for opening days and admission information, and bus operators' websites for service information.
-
 
 <!--
 水戸は、徳川家ゆかりの史跡や日本庭園が残る歴史的な都市です。偕楽園や水戸城跡に加え、現代美術や音楽、演劇を紹介する水戸芸術館もあります。
