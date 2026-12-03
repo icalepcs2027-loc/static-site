@@ -3,10 +3,10 @@ title: "Policies & Code of Conduct"
 url: "/about/policies/"
 ---
 
-## Policies
+# Code of Conduct
 
 `To be added`
 
-## Code of Conduct
+# Privacy　Policy
 
 `To be added`
