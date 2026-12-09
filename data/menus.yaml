@@ -18,7 +18,7 @@ main:
         url: "/app/"
       - name: "FAQ"
         url: "/faq/"
-      - name: "Policies & Conduct"
+      - name: "Code of Conduct"
         url: "/policies/"
 
   - name: "Program"
