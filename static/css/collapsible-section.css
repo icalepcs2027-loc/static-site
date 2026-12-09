@@ -1,0 +1,34 @@
+.collapsible-section {
+    margin: 1.5rem 0;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+}
+
+.collapsible-section > summary {
+    padding: 1rem 1.25rem;
+    cursor: pointer;
+    list-style-position: inside;
+}
+
+.collapsible-section > summary > h1 {
+    display: inline;
+    margin: 0;
+}
+
+.collapsible-section > summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+.collapsible-section[open] > summary {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.collapsible-section-content {
+    padding: 0.25rem 1.25rem 1.25rem;
+}
+
+.dark .collapsible-section,
+.dark .collapsible-section[open] > summary {
+    border-color: #334155;
+}

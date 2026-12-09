@@ -1,77 +1,195 @@
 ---
 title: "Getting to Mito"
 url: "/travel/city/"
-embed_map_src: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.0475355609383!2d139.76189917637843!3d35.675782772588394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bf0a071f45f%3A0x6ec0a2948e6c867a!2sTokyo%20International%20Forum!5e0!3m2!1sen!2sjp!4v1700000000000!5m2!1sen!2sjp"
 ---
 
-Under construction.
+Fares below are standard adult one-way fares without discounts. Where limited express trains are used, fares include ordinary-class reserved seats. All timetable entries are in Japan Standard Time (JST).
 
-<!--
-
-Tokyo features two world-class international airports: **Haneda Airport (HND)** and **Narita Airport (NRT)**. Navigating to the Tokyo International Forum (TIF) is highly straightforward using rapid train connections or airport limousine coaches.
+Information checked on **Early December 2026**. Services and fares may change before the conference; check the linked official pages before traveling.
 
 {{< tab-container >}}
-    {{< tab title="From Haneda Airport (HND)" >}}
-Haneda Airport is located much closer to central Tokyo (approx. 15 km) and is highly convenient.
 
-- **By Train**:
-  - **Route 1 (Recommended - ~30 mins)**
-    1. Take the **Tokyo Monorail** from Haneda Terminal 1/2/3 to **Hamamatsucho Station** (13 mins via Haneda Express).
-    2. Transfer to the **JR Yamanote Line** or **JR Keihin-Tohoku Line** northbound to **Yurakucho Station** (4 mins).
-    3. Tokyo International Forum is a 1-minute walk from JR Yurakucho Station.
+{{< tab title="From Haneda Airport" >}}
 
-  - **Route 2 (Alternate - ~35-45 mins)**:
-    1. Take the **Keikyū Airport Line** (Airport Limited Express) from Haneda Airport to **Shinagawa Station** (15-20 mins).
-    2. Transfer to the **JR Yamanote Line** or **JR Keihin-Tohoku Line** northbound to **Yurakucho Station** (10 mins).
-    3. Tokyo International Forum is a 1-minute walk from JR Yurakucho Station.
+Most international flights at Haneda Airport arrive at Terminal 3.
 
-- **By Bus (~30-50 mins)**:
-  1. Take the **Airport Limousine Bus** or **Keikyū Limousine Bus** bound for Tokyo Station (Yaesu Exit / Tekko Building).
-  2. Tokyo International Forum is a 5-minute walk from Tokyo Station.
-  3. For more information, please visit the [Airport Limousine Bus](https://www.limousinebus.co.jp/en/) or [Keikyu Bus](https://www.keikyu-bus.co.jp/en) websites.
+{{< collapsible-section >}}
 
-- **By Taxi (~¥7,000 - ¥9,000)**:
-  - Takes about 25-40 minutes depending on traffic.
-    {{< /tab >}}
+# Train
 
-    {{< tab title="From Narita Airport (NRT)" >}}
-Narita Airport handles a large portion of long-haul international flights and is located approx. 60 km outside central Tokyo.
+- **Estimated time:** About 2–2.5 hours.
+- **Standard fee:** **JPY 4,330**, including the limited express supplement.
+- **Transfers:** 1, at Shinagawa Station.
 
-- **By JR Narita Express (N'EX) (Recommended - ~60 mins train ride)**:
-  1. Take the **Narita Express** directly from the airport terminals to **Tokyo Station** (arrives at underground Sobu Line platforms).
-  2. Tokyo International Forum is a 10-15 minute walk from the Sobu Line platforms.
+1. From **Haneda Airport Terminal 3 Station**, take a **Keikyu train** running directly to **Shinagawa** (about 15–20 minutes). Check the destination before boarding; some services require an additional change at Keikyu Kamata.
+2. At **Shinagawa**, change to a JR Joban Line limited express **Hitachi** or **Tokiwa** that stops at **Mito**. This leg takes about 1.5 hours.
 
-- **By Keisei Skyliner (Alternate - ~60 mins)**:
-  1. Take the **Keisei Skyliner** from Narita to **Nippori Station** (36 mins).
-  2. Transfer to the **JR Yamanote Line** or **JR Keihin-Tohoku Line** southbound to **Yurakucho Station** (15 mins).
-  3. Tokyo International Forum is a 1-minute walk from Yurakucho Station.
+Buy the Keikyu ticket at the airport station. For the JR leg, purchase a **base-fare ticket and a reserved-seat limited express ticket** at a JR ticket counter or reserved-seat ticket machine before boarding. An IC card alone does not cover the limited express supplement.
 
-- **By Airport Limousine Bus (60-90 mins)**:
-  1. Take the **Airport Limousine Bus** from Narita Airport Terminals to **Tokyo Station** (stops at Yaesu South Exit).
-  2. Tokyo International Forum is a 5-minute walk from the bus stop.
-  3. For more information, please visit the [Airport Limousine Bus](https://www.limousinebus.co.jp/en/) website.
+## Timetables and Journey Planning
 
-    {{< /tab >}}
+[Keikyu airport access and journey search](https://www.haneda-tokyo-access.com/en/) / [JR East station timetables](https://timetables.jreast.co.jp/en/).
 
-    {{< tab title="Local Subway" >}}
-The Tokyo International Forum is accessible via several major train and subway stations, providing convenient access from anywhere in the city:
+{{< /collapsible-section >}}
 
-- **JR Rail Network**:
-  - **Yurakucho Station**: 1-minute walk from the **International Forum Exit**.
-  - **Tokyo Station**: 5-minute walk from the Keiyo Line underground concourse (directly connected to the Forum's B1F).
+{{< collapsible-section >}}
 
-- **Tokyo Metro Subway Lines**:
-  - **Yurakucho Line**: (Y-18): Directly connected to **Yurakucho Station**.
-  - **Chiyoda Line**: (C-10): 5-minute walk from **Nijubashimae Station**.
-  - **Marunouchi Line**: (M-17): 5-minute walk from **Tokyo Station**.
-  - **Hibiya Line** (H-09) / **Ginza Line** (G-09): 5-minute walk from **Ginza Station**.
-  - **Hibiya Line** (H-08) / **Chiyoda Line** (C-09): 5 to 7-minute walk from **Hibiya Station**.
-  - **Ginza Line** (G-10): 7-minute walk from **Kyobashi Station**.
+# Highway Bus
 
+- **Estimated time:** 2 hours 10 minutes
+- **Standard fee:** JPY 4,100.
 
-- **Toei Subway Lines**:
-  - **Toei Mita Line** (I-08): 5 mins walk from **Hibiya Station**.
+Take the direct airport bus toward Hitachi and get off at **Mito Station South Exit**.
 
-    {{< /tab >}}
+## Timetable
+
+**Only one bus service operates** from Haneda Airport to Mito each day.
+
+| Terminal 3 departure | Terminal 2 departure | Terminal 1 departure | Mito Station South Exit arrival |
+| --- | --- | --- | --- |
+| 13:15 | 13:25 | 13:30 | 15:25 |
+
+See the [official timetable, fares, and ticket instructions (Ibaraki Kotsu, Japanese)](https://www.ibako.co.jp/airport/haneda/from_haneda_airport.html) or the [official timetable PDF](https://www.ibako.co.jp/airport/haneda/pdf/20251001_airport_haneda.pdf).
+
+## Boarding and Tickets
+
+At **Terminal 3**, buy a same-day ticket from the limousine bus ticket machine on **2F (arrivals)**, then follow the signs to **bus stop 1 on 1F**. Tickets are sold before boarding, subject to seat availability.
+
+For other terminals:
+
+| Terminal | Bus stop | Ticket purchase |
+| --- | --- | --- |
+| Terminal 1 | Stop 3 | Limousine bus ticket machine, 1F arrivals |
+| Terminal 2 | Stop 4 | Limousine bus ticket machine, 1F arrivals |
+| Terminal 3 | Stop 1 | Limousine bus ticket machine, 2F arrivals |
+{{< /collapsible-section >}}
+
+{{< /tab >}}
+
+{{< tab title="From Narita Airport" >}}
+{{< collapsible-section >}}
+
+# Train
+
+- **Estimated time:** About 2–3 hours, depending on connections.
+- **Standard fee:** JPY 6,580, including the limited express supplement.
+- **Transfers:** 1, at Ueno Station (Keisei line to JR line).
+
+1. **From Terminal 1:** Go to Narita Airport Terminal 1 Station on B1F. **From Terminal 2:** Go to Narita Airport Terminal 2·3 Station on B1F. **From Terminal 3:** Move to Terminal 2 by the [free shuttle bus](https://www.narita-airport.jp/en/access/shuttlebus/) or walk.
+2. Take the **Keisei Skyliner** to Keisei Ueno (about 40–60 minutes). Keisei Ueno and JR Ueno are separate stations; allow about **10 minutes** for the walk and station transfer.
+3. At **JR Ueno**, take a JR Joban Line limited express **Hitachi** or **Tokiwa** that stops at **Mito** (about 65–90 minutes).
+
+Purchase a reserved-seat Skyliner ticket at the airport's Keisei ticket counter or ticket machine. At JR Ueno, purchase a **base-fare ticket and a reserved-seat limited express ticket** for Mito before boarding.
+
+## Timetables and Journey Planning
+
+[Skyliner timetables](https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php) / [Skyliner ticket purchase guide](https://www.keisei.co.jp/keisei/tetudou/skyliner/us/skyliner/purchase.php) / [JR East station timetables](https://timetables.jreast.co.jp/en/).
+
+{{< /collapsible-section >}}
+{{< collapsible-section >}}
+
+# Highway Bus
+
+- **Estimated time:** About 2 hours 5–20 minutes to Mito Station.
+- **Standard fee:** JPY 3,800.
+
+Take the **Rose Liner** toward Mito/Hitachi and get off at **Mito Station South Exit**.
+
+## Timetable
+
+| Terminal 3 departure | Terminal 2 departure | Terminal 1 departure | Mito Station South Exit arrival |
+| --- | --- | --- | --- |
+| 13:40 | 13:45 | 13:50 | 15:53 |
+| 15:40 | 15:45 | 15:50 | 17:58 |
+| 17:40 | 17:45 | 17:50 | 19:58 |
+
+See the [official timetable, fares, and ticket instructions (Ibaraki Kotsu, Japanese)](https://www.ibako.co.jp/airport/narita/from_narita_airport.html), the [official timetable PDF](https://www.ibako.co.jp/airport/narita/pdf/airport_narita_20260401.pdf), and the [operator's terminal boarding guide](https://www.keiseibus.co.jp/express-bus/90122-2/).
+
+## Boarding and Tickets
+
+Buy a **same-day ticket at the Keisei bus ticket counter on 1F** of your terminal before boarding. Purchasing the ticket also secures your seat, subject to availability.
+
+| Terminal | Bus stop | Ticket purchase |
+| --- | --- | --- |
+| Terminal 1 | Stop 8, 1F arrivals | Keisei counter, 1F |
+| Terminal 2 | Stop 10, 1F arrivals | Keisei counter, 1F |
+| Terminal 3 | Stop 11 | Keisei counter, 1F |
+
+{{< /collapsible-section >}}
+
+{{< /tab >}}
+
+{{< tab title="From Tokyo Station" >}}
+
+{{< collapsible-section >}}
+
+# Train
+
+- **Estimated time:** About 75–90 minutes to Mito Station.
+- **Standard fee:** JPY 4,000, including an ordinary-class reserved seat.
+- **Transfers:** 0.
+
+Take a **Hitachi** or **Tokiwa** limited express train on the JR Joban Line directly to **Mito Station**. Some Tokiwa services terminate at Tsuchiura and do not reach Mito; check the destination before boarding.
+
+## Boarding and Tickets
+
+Follow the signs for JR Joban Line limited express trains. Buy both the basic fare ticket and the limited express reserved-seat ticket at a JR ticket counter or a reserved-seat ticket machine. A Suica or PASMO card alone does not cover the limited express supplement.
+
+## Timetables and Journey Planning
+
+See [JR East's official timetables](https://timetables.jreast.co.jp/en/) for departures from Tokyo Station toward Mito on the Joban Line.
+
+{{< /collapsible-section >}}
+{{< collapsible-section >}}
+
+# Highway Bus
+
+- **Estimated time:** About 2 hours.
+- **Standard fee:** JPY 2,350.
+
+Take the **Mito-go** highway bus from **Tokyo Station Yaesu South Exit** toward Mito. Services operate via either Akatsuka or the Ibaraki Prefectural Office (Kencho).
+
+For direct access to the conference venue, choose a service **via Akatsuka** and get off at **Izumi-cho 1-chome**, near Mito City Civic Center. Alternatively, get off at **Mito Station** and follow the directions on the [Venue page]({{< relref "travel/venue.md" >}}).
+
+## Boarding and Tickets
+
+Use the **JR Expressway Bus Terminal at Yaesu South Exit** and check the departure board for the boarding bay. Tickets are available at the JR bus ticket counter and ticket machines.
+
+Most services are first-come, first-served. **Departures at 22:00 or later require a seat reservation**; buy a ticket in advance through Kosoku Bus Net or the JR bus ticket counter or machines.
+
+## Timetable
+
+There are frequent departures. See the [official timetable and route information (Ibaraki Kotsu, Japanese)](https://www.ibako.co.jp/highway/mito-tokyo/from_tokyo_highway.html), [ticket instructions](https://www.ibako.co.jp/highway/mito-tokyo/ticket.html), and [fare revision notice effective December 21, 2026](https://www.ibako.co.jp/contents/newsrelease/2026/11/32733.html).
+
+{{< /collapsible-section >}}
+
+{{< /tab >}}
+
+{{< tab title="Others" >}}
+
+# From Tsukuba (Highway Bus)
+
+- **Estimated time:** About 1.5–2 hours 
+- **Standard fee:** JPY 1,300.
+
+Take the **TM Liner** from **Tsukuba Center**, next to Tsukuba Station, toward Mito. Pay the fare when boarding the Mito-bound bus.
+
+Weekday services run to **Mito Station South Exit** via the Ibaraki Prefectural Office. Weekend and public holiday services take a different route via Akatsuka and **Izumi-cho 1-chome**, near the conference venue. Check the timetable for your travel date.
+
+See [Kantetsu's official TM Liner guide](https://www.kantetsu.co.jp/highwaybus/mito-tsukuba) and the [official timetable PDF](https://www.kantetsu.co.jp/cms/wp-content/themes/kr/pdf/bus/hw_time_mito-tsukuba.pdf).
+
+Alternatively, take a bus from Tsukuba Center to Tsuchiura Station, then transfer to a JR Joban Line limited express train to Mito.
+
+# From Tokai Station (J-PARC)
+
+- **Estimated time:** About 15–20 minutes by train from Tokai Station.
+- **Standard fee:** JPY 260 for the train.
+- **Transfers:** 0 between Tokai Station and Mito Station.
+
+From **Tokai Station**, take a southbound JR Joban Line **local train** continuing directly to Mito Station. Check that the train continues beyond Katsuta to Mito. No limited express ticket or seat reservation is needed.
+
+See [J-PARC's official access information](https://www.j-parc.jp/en/access.html) and [JR East's official timetables](https://timetables.jreast.co.jp/en/).
+
+{{< /tab >}}
+
 {{< /tab-container >}}
--->

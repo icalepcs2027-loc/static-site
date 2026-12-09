@@ -28,6 +28,9 @@
 {{ if .HasShortcode "photo-gallery" }}
 <link rel="stylesheet" href="{{ `css/photo-gallery.css` | relURL }}">
 {{ end }}
+{{ if .HasShortcode "collapsible-section" }}
+<link rel="stylesheet" href="{{ `css/collapsible-section.css` | relURL }}">
+{{ end }}
 
 {{ if .Site.Params.text_style }}
 <style>

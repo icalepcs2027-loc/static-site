@@ -1,0 +1,13 @@
+{{- $html := .Page.RenderString (dict "display" "block") .Inner | strings.TrimSpace -}}
+{{- $headings := findRE `(?s)^<h1\b[^>]*>.*?</h1>` $html 1 -}}
+{{- if not $headings -}}
+    {{- errorf "collapsible-section must start with a level-one Markdown heading: %s" .Position -}}
+{{- else -}}
+    {{- $heading := index $headings 0 -}}
+    <details class="collapsible-section">
+        <summary>{{ $heading | safeHTML }}</summary>
+        <div class="collapsible-section-content">
+            {{ strings.TrimPrefix $heading $html | safeHTML }}
+        </div>
+    </details>
+{{- end -}}
