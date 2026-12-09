@@ -3,8 +3,6 @@ title: "Code of Conduct"
 url: "/about/policies/"
 ---
 
-# Code of Conduct
-
 ## 1. Commitment
 
 ICALEPCS 2027 is committed to providing a safe, respectful, inclusive, and welcoming environment for everyone.
