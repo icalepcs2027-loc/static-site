@@ -7,6 +7,8 @@ Fares below are standard adult one-way fares without discounts. Where limited ex
 
 Information checked on **Early December 2026**. Services and fares may change before the conference; check the linked official pages before traveling.
 
+![Access map to Mito and the conference venue](../../img/access.png)
+
 {{< tab-container >}}
 
 {{< tab title="From Haneda Airport" >}}
