@@ -44,8 +44,8 @@
   chairs: []
   members: []
 
-- id: "Editional Team"
-  title: "Editional Team"
+- id: "Editorial Team"
+  title: "Editorial Team"
   hide_members: false
 
   chairs: 
@@ -97,8 +97,8 @@
       surname: "Sato"
       institution: "KEK/J-PARC"
 
-    - name: "Yang"
-      surname: "Ming"
+    - name: "Min"
+      surname: "Yang"
       institution: "KEK/J-PARC"
 
     - name: "Yuichi"
