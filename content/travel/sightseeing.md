@@ -5,6 +5,8 @@ url: "/travel/sightseeing/"
 
 Mito is a historic city with sites associated with the Tokugawa family and traditional Japanese gardens. Alongside Kairakuen Garden and the Mito Castle Ruins, Art Tower Mito presents contemporary art, music, and theater.
 
+{{< toc >}}
+
 # About Mito
 
 {{< photo-gallery >}}
@@ -75,17 +77,7 @@ The Mito Castle Ruins occupy the site of the Mito Tokugawa family's castle. No c
 
 ## Dining Near the Venue
 
-Restaurants near the venue serve sushi, soba noodles, tempura, tonkatsu, grilled eel, and other Japanese dishes. For lunch close to the venue, the restaurant floor on the ninth floor of Keisei Department Store, across the street, is a convenient option. Long-established restaurants serving regional dishes and eel are also within walking distance.
-
-| Restaurant | Food and specialties | Access from the venue |
-| --- | --- | --- |
-| [Sushi Ichihana](https://www.mitokeisei.co.jp/shop/3606/) | Sushi, including hand-pressed nigiri made with tuna and other fish, using rice from Ibaraki. | Ninth floor of Keisei Department Store, across the street. |
-| [Hitachi Aki Soba Izumi](https://www.mitokeisei.co.jp/shop/3601/) | Hot and cold soba noodles made with buckwheat from Ibaraki, and tempura. | Ninth floor of Keisei Department Store, across the street. |
-| [Kodawari Tonkatsu Adima](https://www.mitokeisei.co.jp/shop/3597/) | Tonkatsu: breaded, deep-fried pork, mainly served as a set meal with rice and cabbage. | Ninth floor of Keisei Department Store, across the street. |
-| [Mito Sansui](https://www.sansui-mito.com/) | A long-established restaurant serving Ibaraki's regional cuisine, including monkfish dishes, pot-cooked rice, and set meals. | Izumi-cho 2-chome, a few minutes on foot. |
-| [Kabayaki Kappo Mito Nuriya](https://e411700.gorp.jp/) | A long-established eel restaurant serving dishes such as unaju: grilled eel glazed with sauce and served over rice in a box. | Izumi-cho 3-chome, approximately 5–10 minutes on foot. |
-
-Allow time to reach the restaurant floor and for queues during busy periods. For eel dishes or multi-course meals, book ahead and allow time for a longer lunch or dinner after the conference. Check each restaurant's official information for opening hours, closing days, and seasonal menus.
+For lunch close to the venue, the restaurant floor on the ninth floor of Keisei Department Store, across the street, is a convenient option.
 
 For more restaurants, see [Mito Civic Center's neighborhood dining guide (Japanese)](https://www.mito-hall.jp/guide/gourmet/). It also includes dishes made with natto, Mito's local fermented soybean specialty.
 

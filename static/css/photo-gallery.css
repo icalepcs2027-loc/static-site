@@ -2,6 +2,10 @@
     margin: 1.5rem 0;
 }
 
+.photo-gallery.venue-photos {
+    max-width: 800px;
+}
+
 .photo-gallery > p {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));

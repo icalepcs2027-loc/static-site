@@ -3,6 +3,11 @@ title: "Venue"
 url: "/travel/venue/"
 ---
 
+{{< photo-gallery class="venue-photos" >}}
+![Mito Civic Center](../../img/venue.jpg)
+![Mito Civic Center and Art Tower Mito](../../img/venue_and_tower.jpeg)
+{{< /photo-gallery >}}
+
 ICALEPCS 2027 will be held at **[Mito Civic Center](https://www.mito-hall.jp/english/)** in Mito, Ibaraki, Japan.
 It is adjacent to Art Tower Mito and across the street from Keisei Department Store, with restaurants and shops nearby.
 
