@@ -21,9 +21,10 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
                 {{ range $chairs }}
                     {{ $fullName := printf "%s %s" .name .surname }}
+                    {{ $avatar := .avatar | default "" | strings.TrimPrefix "/" }}
                     <div class="bg-brand-primary/5 dark:bg-brand-primary/10 border border-brand-primary/10 dark:border-brand-primary/20 rounded-xl p-5 flex items-center gap-5 shadow-sm group/card hover:shadow-md transition-shadow duration-200">
-                        {{ if .avatar }}
-                        <img src="{{ .avatar | strings.TrimPrefix "/" | relURL }}" alt="{{ $fullName }}" class="w-14 h-14 rounded-full object-cover flex-shrink-0 border border-brand-primary/10 group-hover/card:scale-105 transition-transform duration-200">
+                        {{ if and $avatar (fileExists (printf "static/%s" $avatar)) }}
+                        <img src="{{ $avatar | relURL }}" alt="{{ $fullName }}" class="w-14 h-14 rounded-full object-cover flex-shrink-0 border border-brand-primary/10 group-hover/card:scale-105 transition-transform duration-200">
                         {{ else }}
                         <div class="w-14 h-14 rounded-full bg-brand-primary/10 text-brand-primary flex items-center justify-center text-2xl flex-shrink-0 group-hover/card:scale-105 transition-transform duration-200">
                             <i class="fas fa-user-tie"></i>
@@ -37,6 +38,9 @@
                             <div class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1 font-medium">
                                 {{ .institution }}{{ if .location }}, {{ .location }}{{ end }}
                             </div>
+                            {{ with .desc }}
+                                <div class="inline-flex px-2 py-0.5 rounded bg-brand-secondary/10 dark:bg-brand-secondary/20 text-brand-secondary dark:text-brand-primary text-[9px] font-extrabold mt-1 tracking-wider">{{ . }}</div>
+                            {{ end }}
                         </div>
                     </div>
                 {{ end }}
@@ -48,9 +52,10 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
                         {{ range $members }}
                             {{ $fullName := printf "%s %s" .name .surname }}
+                            {{ $avatar := .avatar | default "" | strings.TrimPrefix "/" }}
                             <div class="flex items-center gap-3.5 p-3.5 bg-slate-50/30 dark:bg-slate-850/10 hover:bg-slate-50 dark:hover:bg-slate-800 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-200">
-                                {{ if .avatar }}
-                                <img src="{{ .avatar | strings.TrimPrefix "/" | relURL }}" alt="{{ $fullName }}" class="w-6 h-6 rounded-full object-cover flex-shrink-0">
+                                {{ if and $avatar (fileExists (printf "static/%s" $avatar)) }}
+                                <img src="{{ $avatar | relURL }}" alt="{{ $fullName }}" class="w-6 h-6 rounded-full object-cover flex-shrink-0">
                                 {{ else }}
                                 <div class="w-1.5 h-1.5 rounded-full bg-brand-primary/50 flex-shrink-0"></div>
                                 {{ end }}
