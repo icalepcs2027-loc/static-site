@@ -11,6 +11,6 @@ To be announced.
 
 The conference banquet is planned at the **Mito Plaza Hotel**. Shuttle buses are planned to operate from the conference venue.
 
-The conference banquet is included in the **Early** and **Regular Registration** fees.
+The conference banquet is included in the **Early** and **Regular Registration** fees. It is also included in the **Student** and **Companion** fees.
 
 Further details will be announced.
