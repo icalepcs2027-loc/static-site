@@ -5,7 +5,7 @@ url: "/about/logo-and-poster/"
 
 ## Conference Logo
 
-To be announced.
+To be introduced.
 
 <!--
 The ICALEPCS 2027 logo is available for download in jpg format. Other formats exist. If necessary, please contact us.
@@ -32,7 +32,7 @@ Any commercial or unsanctioned promotional use of the IPAC'28 logo by unaffiliat
 
 ## Conference Poster
 
-To be announced.
+To be introduced.
 
 <!--
 

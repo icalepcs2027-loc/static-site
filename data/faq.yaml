@@ -2,20 +2,18 @@
 # Set hidden: true on an item or section to hide it.
 # Internal links are relative to /about/faq/ so they also work under a test-site subdirectory.
 intro: >-
-  Find quick answers about ICALEPCS 2027, registration, abstract submission, social events, facility tours, and travel. Follow the links in each answer for further details.
-
+  Find quick answers about ICALEPCS 2027.
 sections:
   - title: "General & Abstracts"
     items:
       - question: "When and where will ICALEPCS 2027 take place?"
         answer: |
           ICALEPCS 2027 will take place on **October 4-8, 2027**, at the **[Mito City Civic Center](https://www.mito-hall.jp/english/)** in Mito, Ibaraki, Japan.  
-          Please see the [Key Dates](../../key-dates/) for the schedule.
+          Please see the  [Venue page](../../travel/venue/) for details and the [Key Dates](../../key-dates/) page for the schedule.
 
       - question: "When can I submit an abstract?"
         answer: |
-          Abstract submission opens on **March 1, 2027**, and closes on **May 31, 2027**.  
-          Please see [Key Dates](../../key-dates/) for the schedule and the [Abstract Submission page](../../authors/abstract/) for the latest submission instructions.
+          Abstract submission is planned to open on **March 1, 2027**, and close on **May 31, 2027**.  
 
       - question: "When will the Satellite Workshops take place?"
         answer: |
@@ -26,30 +24,12 @@ sections:
     items:
       - question: "When will registration open?"
         answer: |
-          Early registration opens on **March 1, 2027**, and closes on **May 31, 2027**. We encourage you to register early to take advantage of the reduced registration fee.  
-          Registration will be handled through Indico. Please see the [Registration page](../../registration/) for the registration link, fees, and deadlines.
-
-      - question: "What are the standard registration fees?"
-        answer: |
-          Please see the [Registration page](../../registration/) for fees and package details. We encourage you to register during the **Early Registration** period to take advantage of the reduced fee.
+          Early registration is planned to open on **March 1, 2027**, and close on **May 31, 2027**. We encourage you to register early to take advantage of the reduced registration fee.  
+          Please see [Key Dates](../../key-dates/) for the schedule.
 
       - question: "Are discounted registration fees available for students?"
         answer: |
-          Yes! Discounted registration fees are available for students. Please see the [Registration page](../../registration/) for details.
-
-  - title: "Social Events & Facility Tours"
-    items:
-      - question: "When and where is the conference banquet?"
-        answer: |
-          The conference banquet is planned for **Thursday, October 7, 2027**, at the **Mito Plaza Hotel**. The banquet fee is included to the registration fees (Except for late registration).
-
-          Please see the [Social Events page](../../program/social/) for details.
-
-      - question: "Will facility tours be offered?"
-        answer: |
-          Facility tours are planned for **Friday, October 8, 2027**, the final day of the conference, with visits to **J-PARC** or **KEK's Tsukuba Campus**.
-
-          Please see the [Facility Tours page](../../program/tour/) for the latest details.
+          Yes, discounted registration fees are available for students. The applicable rate depends on the registration period.
 
   - title: "Visas, Travel & Accommodation"
     items:
