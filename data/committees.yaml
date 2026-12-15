@@ -35,11 +35,11 @@
     - name: "Shuei"
       surname: "Yamada"
       institution: "KEK"
-      desc: "Conference Chair"
+      desc: "ICALEPCS2027 Conference Chair"
     - name: "Massonori"
       surname: "Satoh"
       institution: "KEK"
-      desc: "Conference Chair"  
+      desc: "ICALEPCS2027 Conference Chair"  
     - name: "Misaki"
       surname: "Komiyama"
       institution: "RIKEN"
@@ -52,9 +52,11 @@
     - name: "Chris"
       surname: "Roderick"
       institution: "CERN"
+      desc: "ICALEPCS2029 Chair"
     - name: "Guobao"
       surname: "Shen"
       institution: "ARGONNE"
+      desc: "ICALEPCS2025 Chair"
 
 - id: "isac"
   title: "International Scientific Advisory Committee (ISAC)"
@@ -221,7 +223,6 @@
     - name: "Hitoshi"
       surname: "Sugimura"
       institution: "KEK"
-      desc: "LOC Chair"
       avatar: "/img/committees/hitoshis.jpg"
 
   members:
