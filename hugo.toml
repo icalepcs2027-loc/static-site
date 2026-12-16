@@ -101,14 +101,22 @@ line_height = "1.65"
 font_family = "Inter"
 heading_font_family = "Montserrat"
 
-# 本文・見出し・リンクとボタン・鮮やかなアクセント・ホバー・背景の色
-body_color = "#3d5964"
-heading_color = "#155e75"
-link_color = "#007da6"
-accent_color = "#00bfff"
-primary_hover_color = "#006480"
-dark_color = "#083344"
-light_background_color = "#effbff"
+# ロゴに合わせた配色：紅色を主色、金色をアクセント、白とクリーム色を背景に使用。
+body_color = "#514449"
+heading_color = "#54262f"
+link_color = "#c9002b"
+accent_color = "#b29b28"
+primary_hover_color = "#a60024"
+dark_color = "#291c20"
+light_background_color = "#fffaf1"
+# トップページ・各ページ冒頭のグラデーション（白 → クリーム → 淡い赤）
+hero_start_color = "#fffdfa"
+hero_middle_color = "#fff2ce"
+hero_end_color = "#f7e0dc"
+# 目次・カード・折りたたみの背景と枠
+surface_color = "#fff8e8"
+border_color = "#ead9bb"
+dark_link_color = "#ff9caf"
 
 # ============================================================================
 # 7. SNSリンク / Social Links

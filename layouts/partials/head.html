@@ -46,6 +46,12 @@
         {{ with .Site.Params.text_style.primary_hover_color }}--conference-primary-hover: {{ . }};{{ end }}
         {{ with .Site.Params.text_style.dark_color }}--conference-dark: {{ . }};{{ end }}
         {{ with .Site.Params.text_style.light_background_color }}--conference-bg-light: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.hero_start_color }}--conference-hero-start: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.hero_middle_color }}--conference-hero-middle: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.hero_end_color }}--conference-hero-end: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.surface_color }}--conference-surface: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.border_color }}--conference-border: {{ . }};{{ end }}
+        {{ with .Site.Params.text_style.dark_link_color }}--conference-dark-link: {{ . }};{{ end }}
         {{ with .Site.Params.text_style.link_color }}
             --color-link-default: {{ . }};
             --color-btn-primary-bg: {{ . }};

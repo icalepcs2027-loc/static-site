@@ -3,7 +3,7 @@
 <section id="home" class="relative pt-40 pb-28 md:pt-48 md:pb-36 conference-hero overflow-hidden">
     <!-- Animated background accents -->
     <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.45),transparent_40%)]"></div>
-    <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_80%,rgba(0,191,255,0.25),transparent_40%)]"></div>
+    <div class="absolute inset-0 conference-hero-glow"></div>
     
     <div class="container relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -160,7 +160,7 @@
                     {{ $entry := . }}
                     {{ with .event }}
 
-                    {{ $badge_class := "bg-blue-50 text-blue-700 border-blue-200" }}
+                    {{ $badge_class := "bg-amber-50 text-amber-800 border-amber-200" }}
                     {{ $badge_label := "Info" }}
 
                     {{ if $entry.pending }}
@@ -224,7 +224,7 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {{ range $i, $item := $news_to_show }}
                 {{ $formatted_news_date := (time $item.date).Format (site.Params.date_fmt | default "January 2, 2006") }}
-                {{ $accent_colors := slice "from-brand-primary to-brand-accent" "from-teal-600 to-cyan-400" "from-sky-600 to-brand-accent" }}
+                {{ $accent_colors := slice "from-brand-primary to-brand-accent" "from-brand-accent to-brand-secondary" "from-brand-secondary to-brand-primary" }}
                 {{ $accent := index $accent_colors (mod $i 3) }}
                 
                 <article class="bg-white rounded-2xl border border-slate-100 shadow-md hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col overflow-hidden group fade-up visible">
