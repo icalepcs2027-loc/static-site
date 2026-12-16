@@ -27,6 +27,8 @@ unsafe = true
 logo_prefix = "ICALEPCS"
 logo_suffix = "2027"
 logo_image = "/img/logos/ICALEPCS2027_logo.png"
+# ヘッダー専用の横長ロゴ。省略時は logo_image を使用します。
+header_logo_image = "/img/logos/ICALEPCS2027_logo_box.png"
 favicon = "/img/logos/ICALEPCS2027_logo.png"
 
 # ---------------------------------------------------------------------------

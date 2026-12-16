@@ -81,19 +81,19 @@
     >
         <div class="container flex items-center justify-between gap-6">
             <a href="{{ `/` | relURL }}" class="flex items-center shrink-0">
-                {{ if .Site.Params.logo_image }}
+                {{ $headerLogo := .Site.Params.header_logo_image | default .Site.Params.logo_image }}
+                {{ if $headerLogo }}
                     <img
-                        src="{{ .Site.Params.logo_image | strings.TrimPrefix "/" | relURL }}"
+                        src="{{ $headerLogo | strings.TrimPrefix "/" | relURL }}"
                         alt="{{ .Site.Params.conf_short_name }} Logo"
-                        class="h-10 w-auto object-contain"
+                        class="object-contain"
+                        style="width: 260px; max-width: calc(100vw - 100px); height: auto;"
                     >
-                {{ end }}
-                <span
-                    class="font-heading"
-                    style="margin-left: 12px; color: var(--color-brand-accent); font-size: 24px; font-weight: 800; white-space: nowrap; -webkit-text-stroke: 1px black; paint-order: stroke fill;"
-                >
+                {{ else }}
+                <span class="font-heading font-extrabold text-2xl">
                     {{ .Site.Params.conf_short_name }}
                 </span>
+                {{ end }}
             </a>
             
             <!-- Header breakpoint: nav = 1000px; matchMedia uses the same width. -->
