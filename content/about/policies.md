@@ -65,7 +65,7 @@ All reports will be taken seriously and handled with sensitivity, impartiality, 
 
 Participants will not be subject to retaliation for reporting concerns in good faith.
 
-In the event of an immediate threat to personal safety, participants should seek assistance from conference staff , venue security, or local emergency services.
+In the event of an immediate threat to personal safety, participants should seek assistance from conference staff or local emergency services.
 
 ## 6. Enforcement
 
