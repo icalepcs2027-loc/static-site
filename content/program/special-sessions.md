@@ -1,6 +1,6 @@
 ---
-title: "Plenary Speakers"
-url: "/program/plenary/"
+title: "Special Sessions"
+url: "/program/special-sessions/"
 ---
 
 To be announced.
