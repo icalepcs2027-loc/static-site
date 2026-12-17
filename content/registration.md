@@ -56,3 +56,7 @@ Only one accompanying person can be added. Companion registration includes:
 
 - The welcome reception.
 - The conference banquet.
+
+## Cancellation and Refund Policy
+
+To be announced.
