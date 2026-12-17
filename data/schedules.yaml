@@ -73,6 +73,12 @@
   type: "close"
   description: "All contributions must upload their final PDF and source files (LaTeX/Word) to the JACoW Scientific Repository for editorial checks."
 
+- date: "2027-10-02T08:00:00+09:00"
+  order: 155
+  title: "ICALEPCS 2027 Satellite Workshops"
+  type: "info"
+  description: "Satellite Workshops take place on October 2-3, 2027."
+
 - date: "2027-10-04T08:00:00+09:00"
   order: 160
   title: "ICALEPCS 2027 Scientific Program"
