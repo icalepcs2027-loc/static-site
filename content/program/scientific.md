@@ -9,26 +9,38 @@ To be announced.
 
 ## Program Classifications & Tracks
 
-To be　announced
+### Group A: Facility Lifecycle and Operation
 
-<!-- 
-The scientific program of IPAC'28 will run over five full days, covering a broad spectrum of accelerator science, particle beam physics, and cutting-edge engineering technologies. 
+Construction, upgrades, operation, and maintenance.
 
-Below is the **Interactive Synoptic Program Timetable**. For detailed sessions, oral contributions, and poster lists, please reference the official JACoW Indico program repository.
+- **Track 01.** Project Status and Control Systems for New Facilities
+- **Track 02.** Control System Upgrades and Modernization in Existing Facilities
+- **Track 03.** Facility Operations, Control System Sustainment and Lifecycle Management
 
-{{< synoptic-table >}} -->
-<!-- 
-### Program Classifications & Tracks
-Contributions and presentations are structured into several primary classifications:
+### Group B: Control System Engineering and Infrastructure
 
-- **MC1: Circular and Linear Colliders**
-- **MC2: Photon Sources and Electron Accelerators**
-- **MC3: Novel Particle Sources and Acceleration Techniques**
-- **MC4: Hadron Accelerators**
-- **MC5: Beam Dynamics and EM Fields**
-- **MC6: Beam Instrumentation, Controls, Feedback and Operational Aspects**
-- **MC7: Accelerator Technology and Partnerships**
-- **MC8: Applications of Accelerators**
+Hardware, networking, timing and synchronization, and equipment integration.
 
-### JACoW Indico Integration
-The complete database of abstracts, speaker bios, parallel session structures, and final contribution downloads is hosted on the **[JACoW Indico Portal](https://jacow.org)**. Please create an account on Indico to manage your abstract submission and review status. -->
+- **Track 04.** Hardware Architecture, Timing and Synchronization
+- **Track 05.** FPGA, Embedded and Real-Time Systems
+- **Track 06.** Control System Infrastructure, Networking and Cybersecurity
+- **Track 07.** Functional Safety, Machine Protection and Protection Systems
+- **Track 08.** Device Integration and Distributed Control Systems
+
+### Group C: Software, Data and Human Interaction
+
+Software, data acquisition and management, user interfaces, and user experience.
+
+- **Track 09.** Software Engineering, Development and Management Tools
+- **Track 10.** Experiment Control and Data Acquisition
+- **Track 11.** Software Architecture and Technology Evolution
+- **Track 12.** Control Room Systems, User Interfaces and Human-System Interaction
+- **Track 13.** Data Management, Engineering and Analytics
+
+### Group D: Advanced and Intelligent Control Technologies
+
+Digital twins, advanced control, and optimization.
+
+- **Track 14.** High-Level Automation and Intelligent Control Systems
+- **Track 15.** Digital Twins, Simulation and Virtual Commissioning
+- **Track 16.** Advanced Control, Feedback Systems and Optimization
