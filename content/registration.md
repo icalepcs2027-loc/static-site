@@ -3,8 +3,6 @@ title: "Registration"
 url: "/registration"
 ---
 
-Registration will be handled through AMARYS system. Details will be announced later.
-
 ## Registration Schedule
 
 Early registration will open on **March 1, 2027**.
