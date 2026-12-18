@@ -1,3 +1,5 @@
+{{ if site.Params.enable_sponsors }}
+{{ .Page.RenderString (dict "display" "block") .Inner }}
 {{ $allSponsors := hugo.Data.sponsors | default (slice) }}
 {{ $tiers := slice
     (dict "key" "platinum" "title" "Platinum Sponsors")
@@ -32,3 +34,6 @@
         </section>
     {{ end }}
 </div>
+{{ else }}
+<p>To be announced.</p>
+{{ end }}
