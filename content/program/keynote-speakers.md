@@ -1,6 +1,6 @@
 ---
-title: "Special Sessions"
-url: "/program/special-sessions/"
+title: "Keynote Speakers"
+url: "/program/keynote-speakers/"
 ---
 
 To be announced.

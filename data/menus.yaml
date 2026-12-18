@@ -26,8 +26,8 @@ main:
     children:
       - name: "Scientific Program"
         url: "/scientific/"
-      - name: "Special Sessions"
-        url: "/special-sessions/"
+      - name: "Keynote Speakers"
+        url: "/keynote-speakers/"
       - name: "Satellite Workshops"
         url: "/satellite/"
       - name: "ICALEPCS awards"
