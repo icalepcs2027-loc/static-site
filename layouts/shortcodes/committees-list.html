@@ -3,6 +3,7 @@
 {{ range $committees }}
     {{ if and . (not .hidden) }}
     {{ $chairs := .chairs | default (slice) }}
+    {{ $chairLabel := .chair_label | default "" | strings.TrimSpace | default "Committee Chair" }}
     {{ $members := .members | default (slice) }}
     {{ $hideMembers := .hide_members }}
     
@@ -31,7 +32,7 @@
                         </div>
                         {{ end }}
                         <div class="flex-grow">
-                            <div class="text-[10px] font-extrabold uppercase tracking-widest text-brand-primary mb-1">Committee Chair</div>
+                            <div class="text-[10px] font-extrabold uppercase tracking-widest text-brand-primary mb-1">{{ $chairLabel }}</div>
                             <h4 class="font-heading font-bold text-brand-secondary dark:text-slate-100 text-lg flex items-center gap-2 m-0 leading-snug">
                                 {{ $fullName }}
                             </h4>

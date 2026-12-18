@@ -1,9 +1,11 @@
 # 委員会は書いた順に表示されます。項目を移動・追加・削除して構成を変更できます。
 # hidden: true は委員会全体を非表示、hide_members: true は一般メンバーのみ非表示です。
 # chairs / members は空欄・省略・[] のいずれでも構いません。id は任意です。
+# chair_label: chairs欄のラベル。省略・空欄の場合は "Committee Chair" を表示します。
 
 - id: "conference_chair"
   title: "Conference Chairs"
+  chair_label: "Conference Chair"
   hide_members: false
 
   # chairs / members にメンバー情報を追加してください。
@@ -22,6 +24,7 @@
 
 - id: "iec"
   title: "ICALEPCS Executive Committee (IEC)"
+  chair_label: ""
   hide_members: false
 
   # chairs / members にメンバー情報を追加してください。
@@ -60,6 +63,7 @@
 
 - id: "isac"
   title: "International Scientific Advisory Committee (ISAC)"
+  chair_label: ""
   hide_members: false
 
   # chairs / members にメンバー情報を追加してください。
@@ -205,6 +209,7 @@
 
 - id: "Editorial Team"
   title: "Editorial Team"
+  chair_label: "Editor in Chief"
   hide_members: false
 
   chairs: 
@@ -217,6 +222,7 @@
 
 - id: "loc"
   title: "Local Organizing Committee (LOC)"
+  chair_label: ""
   hide_members: false
 
   chairs:
