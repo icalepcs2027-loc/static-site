@@ -6,57 +6,51 @@
   order: 10
   title: "ICALEPCS 2027 Website Opening"
   type: "info"
-  description: "The ICALEPCS 2027 website is scheduled to launch on January 4, 2027."
 
-# 1月中旬の正確な開始日は未定。内部処理用の代表日として1月15日を使用。
-- date: "2027-01-15T00:00:00+09:00"
-  season: "Mid-January 2027"
+- date: "2027-01-18T00:00:00+09:00"
   order: 20
   title: "Exhibition Registration Opens"
   type: "open"
-  description: "Exhibition registration is scheduled to open in mid-January 2027."
 
 - date: "2027-03-01T00:00:00+09:00"
   order: 30
   title: "Early Registration & Abstract Submission Opens"
   type: "open"
-  description: "Early registration and abstract submission open."
 
-- date: "2027-05-31T23:59:59+09:00"
+- date: "2027-04-15T23:59:59+09:00"
   order: 50
   title: "Early Registration & Abstract Submission Closes"
   type: "close"
-  description: "Early registration and abstract submission close."
 
-- date: "2027-06-01T00:00:00+09:00"
+- date: "2027-04-16T00:00:00+09:00"
   order: 70
   title: "Regular Registration Opens"
   type: "open"
-  description: "Regular registration opens."
 
-- date: "2027-07-31T23:59:59+09:00"
+- date: "2027-08-31T23:59:59+09:00"
   order: 80
   title: "Regular Registration Closes"
   type: "close"
-  description: "Regular registration closes."
-
-- date: "2027-08-01T00:00:00+09:00"
-  order: 90
-  title: "Late Registration Opens"
-  type: "open"
-  description: "Late registration opens."
 
 - date: "2027-08-31T23:59:59+09:00"
-  order: 100
+  order: 90
   title: "Exhibition Registration Closes"
   type: "close"
-  description: "Exhibition registration closes."
 
-- date: "2027-08-31T23:59:59+09:00"
-  order: 110
-  title: "Late Registration Closes"
-  type: "close"
-  description: "Late registration closes."
+- date: "2027-09-01T00:00:00+09:00"
+  order: 100
+  title: "Late Registration Opens"
+  type: "open"
+
+- date: "2027-10-02T08:00:00+09:00"
+  order: 155
+  title: "ICALEPCS 2027 Satellite Workshops"
+  type: "info"
+
+- date: "2027-10-04T08:00:00+09:00"
+  order: 160
+  title: "ICALEPCS 2027 Scientific Program"
+  type: "info"
 
 # 以下は日程未定・非表示の項目。
 - date: ""
@@ -73,14 +67,3 @@
   type: "close"
   description: "All contributions must upload their final PDF and source files (LaTeX/Word) to the JACoW Scientific Repository for editorial checks."
 
-- date: "2027-10-02T08:00:00+09:00"
-  order: 155
-  title: "ICALEPCS 2027 Satellite Workshops"
-  type: "info"
-  description: "Satellite Workshops take place on October 2-3, 2027."
-
-- date: "2027-10-04T08:00:00+09:00"
-  order: 160
-  title: "ICALEPCS 2027 Scientific Program"
-  type: "info"
-  description: "Timetable sessions, plenary keynotes, parallel talks, commercial exhibitions, and the official social banquet."
