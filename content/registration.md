@@ -3,7 +3,7 @@ title: "Registration"
 url: "/registration"
 ---
 
-Registration will be handled through [Indico](https://indico.jacow.org/event/139/).
+Registration will be handled through AMARYS system. Details will be announced later.
 
 ## Registration Schedule
 

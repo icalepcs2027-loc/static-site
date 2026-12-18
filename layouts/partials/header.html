@@ -87,7 +87,7 @@
                         src="{{ $headerLogo | strings.TrimPrefix "/" | relURL }}"
                         alt="{{ .Site.Params.conf_short_name }} Logo"
                         class="object-contain"
-                        style="width: 260px; max-width: calc(100vw - 100px); height: auto;"
+                        style="width: clamp(220px, 20vw, 260px); max-width: calc(100vw - 100px); height: auto;"
                     >
                 {{ else }}
                 <span class="font-heading font-extrabold text-2xl">
@@ -105,7 +105,7 @@
             <!-- Nav Links (Desktop & Mobile Drawer) -->
             <nav
                 :class="{ 'max-nav:translate-x-0': mobileMenuOpen, 'max-nav:translate-x-full': !mobileMenuOpen }"
-                class="max-nav:fixed max-nav:top-0 max-nav:right-0 max-nav:h-screen max-nav:w-72 max-nav:bg-brand-dark/95 max-nav:p-8 max-nav:flex-col max-nav:justify-start max-nav:items-start max-nav:pt-24 max-nav:z-40 max-nav:shadow-2xl transition-transform duration-300 ease-in-out nav:flex nav:items-center nav:gap-6 nav:shrink-0 max-nav:overflow-y-auto max-nav:translate-x-full max-nav:text-white"
+                class="max-nav:fixed max-nav:top-0 max-nav:right-0 max-nav:h-screen max-nav:w-72 max-nav:bg-brand-dark/95 max-nav:p-8 max-nav:flex-col max-nav:justify-start max-nav:items-start max-nav:pt-24 max-nav:z-40 max-nav:shadow-2xl transition-transform duration-300 ease-in-out nav:flex nav:items-center nav:gap-3 xl:gap-6 nav:text-sm xl:text-base nav:shrink-0 max-nav:overflow-y-auto max-nav:translate-x-full max-nav:text-white"
                 id="nav-links"
             >
                 {{ $current := . }}
@@ -200,11 +200,14 @@
                         </a>
                     {{ end }}
                 {{ end }}
-                {{ with .Site.Params.registration_link }}
-                <a href="{{ . | strings.TrimPrefix "/" | relURL }}" class="mt-4 nav:mt-0 w-full nav:w-auto text-center inline-block px-5 py-2 rounded-full font-bold text-sm bg-brand-primary text-white! hover:bg-brand-primary-hover shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200">Register</a>
-                {{ else }}
-                <span aria-disabled="true" title="Registration details will be announced soon." class="mt-4 nav:mt-0 w-full nav:w-auto text-center inline-block px-5 py-2 rounded-full font-bold text-sm bg-brand-primary text-white! shadow-md">Register</span>
-                {{ end }}
+                <div class="mt-4 nav:mt-0 flex items-center gap-2 shrink-0">
+                    <a href="https://indico.jacow.org/event/139/" target="_blank" rel="noopener noreferrer" class="text-center inline-block px-5 py-2 rounded-full font-bold text-sm bg-brand-primary text-white! hover:bg-brand-primary-hover shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200">Indico</a>
+                    {{ with .Site.Params.registration_link }}
+                    <a href="{{ . | strings.TrimPrefix "/" | relURL }}" class="text-center inline-block px-5 py-2 rounded-full font-bold text-sm bg-brand-primary text-white! hover:bg-brand-primary-hover shadow-md hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200">Register</a>
+                    {{ else }}
+                    <button type="button" disabled aria-disabled="true" title="Registration details will be announced soon." class="text-center inline-block px-5 py-2 rounded-full font-bold text-sm bg-slate-200 text-slate-500 dark:bg-slate-800 dark:text-slate-400 border-0 cursor-not-allowed">Register</button>
+                    {{ end }}
+                </div>
             </nav>
         </div>
     </div>
