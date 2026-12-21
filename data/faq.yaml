@@ -35,6 +35,10 @@ sections:
         answer: |
           Will be announced later. Please see the [Registration page](../../registration/) for details and updates.
 
+      - question: "What is the cancellation and refund policy?"
+        answer: |
+          Please see the [Cancellation and Refund Policy section of the Registration page](../../registration/#cancellation-and-refund-policy).
+
   - title: "Visas, Travel & Accommodation"
     items:
       - question: "How can I get to the conference venue?"
