@@ -3,9 +3,9 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
             <!-- Brand Column -->
             <div class="flex flex-col gap-4">
-                <a href="{{ `/` | relURL }}" class="flex items-center">
+                <a href="{{ site.Home.RelPermalink }}" class="flex items-center">
                     {{ if .Site.Params.logo_image }}
-                        <img src="{{ .Site.Params.logo_image | strings.TrimPrefix "/" | relURL }}" alt="{{ .Site.Params.conf_short_name }} Logo" class="h-12 w-auto object-contain">
+                        <img src="{{ .Site.Params.logo_image | strings.TrimPrefix "/" | relURL }}" alt="{{ .Site.Params.conf_short_name }} Logo" class="w-full object-contain" style="max-width: 240px; height: auto; background: #fff; padding: 8px; border-radius: 8px;">
                     {{ else }}
                         <span class="font-heading text-2xl font-extrabold tracking-wide text-white">
                             {{ .Site.Params.logo_prefix }}<span class="text-brand-primary">{{ .Site.Params.logo_suffix }}</span>
@@ -13,7 +13,7 @@
                     {{ end }}
                 </a>
                 <p class="text-white/80 text-sm leading-relaxed max-w-sm">
-                    The {{ .Site.Params.conf_full_name }}. Bringing together the brightest minds in accelerator science and engineering.
+                    {{ .Site.Params.conf_full_name }}.
                 </p>
                 <div class="flex items-center gap-3.5 mt-2">
                     {{ with .Site.Params.social.twitter }}
@@ -83,7 +83,7 @@
         </div>
 
         <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
-            <p>&copy; 2028 {{ .Site.Params.conf_short_name }} Conference. All rights reserved.</p>
+            <p>&copy; 2027 {{ .Site.Params.conf_short_name }} Local Organizing Committee.</p>
             <a href="{{ `privacy/` | relURL }}" class="hover:text-white transition-colors">Privacy Notice</a>
         </div>
     </div>
