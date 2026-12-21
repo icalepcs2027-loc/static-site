@@ -57,4 +57,20 @@ Only one accompanying person can be added. Companion registration includes:
 
 ## Cancellation and Refund Policy
 
-To be announced.
+All cancellation requests must be submitted by email to [contact@icalepcs2027.org](mailto:contact@icalepsc2027.org).
+
+Refunds of conference registration fees will be processed according to the following schedule:
+
+- **On or before July 31, 2027**: 100% refund.
+- **August 1–31, 2027**: 80% refund.
+- **On or after September 1, 2027**: No refund.
+
+All deadlines are based on Japan Standard Time (JST).
+
+Refund requests due to exceptional circumstances, such as visa refusal or illness, will be considered on a case-by-case basis by the Local Organizing Committee (LOC).
+
+No refunds will be issued for no-shows.
+
+Accommodation cancellations are subject to the cancellation policies of the respective hotels and are handled separately from conference registration cancellations.
+
+Cancellation policies for exhibitors and sponsors are specified separately in the Exhibition and Sponsorship Prospectus.
