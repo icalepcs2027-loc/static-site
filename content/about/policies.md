@@ -93,3 +93,5 @@ Designated on-site contacts will be announced before the conference.
 ---
 
 We appreciate the cooperation of all participants in making ICALEPCS 2027 a safe, respectful, productive, and enjoyable experience for everyone.
+
+For information on how personal data is handled, please see our [Privacy Notice]({{< relref "privacy.md" >}}).
