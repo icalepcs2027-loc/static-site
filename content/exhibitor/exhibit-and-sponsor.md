@@ -66,9 +66,9 @@ Price: **JPY 200,000**
 
 ## Exhibition Registration
 
-Exhibition registration is planned to be handled through Indico. The registration page is currently being prepared.
+Applications will be accepted on a first-come, first-served basis starting January 18, 2027.
 
-~~Exhibition registration page~~ — **To be announced.**
+To apply for the Industrial Exhibition, please complete the [Exhibition Registration form on Indico](https://indico.jacow.org/event/139/registrations/140/).
 
 ### Exhibition Inquiries
 
