@@ -26,10 +26,12 @@ unsafe = true
 # logo_prefix / logo_suffix は文字ロゴ用です。
 logo_prefix = "ICALEPCS"
 logo_suffix = "2027"
-logo_image = "/img/logos/ICALEPCS2027_logo_box.png"
+# 一時的にダミーロゴを使用。元画像: /img/logos/ICALEPCS2027_logo_box.png
+logo_image = "/img/logos/logo_box_dummy.png"
 # ヘッダー専用の横長ロゴ。省略時は logo_image を使用します。
-header_logo_image = "/img/logos/ICALEPCS2027_logo_box.png"
-favicon = "/img/logos/ICALEPCS2027_logo_square.png"
+header_logo_image = "/img/logos/logo_box_dummy.png"
+# 元画像: /img/logos/ICALEPCS2027_logo_square.png
+favicon = "/img/logos/logo_square_dummy.png"
 
 # ---------------------------------------------------------------------------
 # 大会名・開催日時・連絡先 / Conference Details
@@ -50,7 +52,8 @@ registration_link = ""
 # hero_image: 冒頭のポスター画像
 # enable_*: 各セクションを表示する場合は true、非表示は false。
 hero_badge = "The 21st International Conference on Accelerator and Large Experimental Physics Control Systems"
-hero_image = "/img/logos/ICALEPCS2027_Poster.png"
+# 一時的にダミーポスターを使用。元画像: /img/logos/ICALEPCS2027_Poster.png
+hero_image = "/img/logos/poster_dummy.png"
 enable_countdown = true
 # 統計表示（手動入力）：参加者数 / 発表件数 / 出展者数
 enable_stats = false
