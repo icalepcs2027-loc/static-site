@@ -13,7 +13,7 @@ Early registration will open on **March 1, 2027**.
 | Regular | JPY 100,000  | JPY 30,000  | August 31, 2027 |
 | Late    | JPY 120,000  | JPY 40,000  | -               |
 
-Dates are shown in Japan Standard Time (JST). Please also refer to [Key Dates](/key-dates/).
+Dates are shown in Japan Standard Time (JST). Please also refer to [Key Dates](../key-dates/).
 
 ## Registration Fees
 
