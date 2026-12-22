@@ -8,7 +8,7 @@ Thank you for your interest in exhibiting at the ICALEPCS 2027 Industrial Exhibi
 
 ICALEPCS brings together control systems specialists from accelerator facilities and experimental physics projects around the world. This is a unique opportunity to showcase your company's systems and products to our international community.
 
-~~Apply for exhibition space~~ — **To be announced.**
+Applications will be accepted on a first-come, first-served basis starting **January 18, 2027**. [Apply for exhibition space on Indico](https://indico.jacow.org/event/139/registrations/140/).
 
 ## Tiered Exhibition Packages
 
@@ -64,12 +64,6 @@ Price: **JPY 200,000**
 
 ---
 
-## Exhibition Registration
-
-Applications will be accepted on a first-come, first-served basis starting January 18, 2027.
-
-To apply for the Industrial Exhibition, please complete the [Exhibition Registration form on Indico](https://indico.jacow.org/event/139/registrations/140/).
-
-### Exhibition Inquiries
+## Exhibition Inquiries
 
 For exhibition inquiries, please email [contact@icalepcs2027.org](mailto:contact@icalepcs2027.org).
