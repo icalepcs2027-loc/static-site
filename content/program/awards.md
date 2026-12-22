@@ -1,6 +1,9 @@
 ---
 title: "ICALEPCS awards"
 url: "/program/awards/"
+# URLからの閲覧は維持し、自動生成の一覧には掲載しません。
+build:
+  list: never
 ---
 
 The ICALEPCS Awards recognize outstanding contributions to the field of control and data acquisition systems for large scientific facilities, as well as leadership and dedication to the international community.
