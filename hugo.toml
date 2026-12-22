@@ -41,7 +41,7 @@ conf_short_name = "ICALEPCS 2027"
 conf_full_name = "The 21st International Conference on Accelerator and Large Experimental Physics Control Systems"
 conf_dates = "October 2-8, 2027"
 conf_start_date = "2027-10-02T08:00:00+09:00"
-conf_location = "Mito Civic Senter, Ibaraki, Japan"
+conf_location = "Mito Civic Center, Ibaraki, Japan"
 email = "contact@icalepcs2027.org"
 # 空欄ならRegisterボタンはグレー表示・無効。下の1行にURLを設定すると有効になります。
 registration_link = ""

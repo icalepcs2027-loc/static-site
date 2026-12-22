@@ -57,7 +57,7 @@ Only one accompanying person can be added. Companion registration includes:
 
 ## Cancellation and Refund Policy
 
-All cancellation requests must be submitted by email to [contact@icalepcs2027.org](mailto:contact@icalepsc2027.org).
+All cancellation requests must be submitted by email to [contact@icalepcs2027.org](mailto:contact@icalepcs2027.org).
 
 Refunds of conference registration fees will be processed according to the following schedule:
 

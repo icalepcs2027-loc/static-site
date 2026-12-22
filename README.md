@@ -58,3 +58,5 @@ Ensure the compiled output file is committed to git.
 
 For a comprehensive guide on template configuration and interactive shortcodes, refer to [usage.md](usage.md).
 
+For production deployment, domain setup, and ongoing releases, see the [GitHub Pages deployment guide (Japanese)](docs/deployment.md).
+
