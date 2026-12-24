@@ -80,14 +80,14 @@
         class="w-full transition-all duration-300"
     >
         <div class="container flex items-center justify-between gap-6">
-            <a href="{{ `/` | relURL }}" class="flex items-center shrink-0">
+            <a href="{{ site.Home.RelPermalink }}" class="flex items-center shrink-0">
                 {{ $headerLogo := .Site.Params.header_logo_image | default .Site.Params.logo_image }}
                 {{ if $headerLogo }}
                     <img
                         src="{{ $headerLogo | strings.TrimPrefix "/" | relURL }}"
                         alt="{{ .Site.Params.conf_short_name }} Logo"
-                        class="object-contain"
-                        style="width: clamp(220px, 20vw, 260px); max-width: calc(100vw - 100px); height: auto;"
+                        class="site-logo site-logo--header"
+                        width="1800" height="426"
                     >
                 {{ else }}
                 <span class="font-heading font-extrabold text-2xl">

@@ -46,6 +46,41 @@
   background: radial-gradient(circle at 80% 80%, color-mix(in srgb, var(--color-brand-accent) 20%, transparent), transparent 40%);
 }
 
+/* Preserve the official logo colors and transparency on light surfaces. */
+.site-logo {
+  display: block;
+  height: auto;
+  object-fit: contain;
+}
+
+.site-logo--header {
+  width: clamp(220px, 20vw, 260px);
+  max-width: calc(100vw - 100px);
+}
+
+.site-logo--footer {
+  width: 100%;
+  max-width: 240px;
+  padding: 0.75rem;
+  border: 1px solid var(--conference-border, #ead9bb);
+  border-radius: 0.75rem;
+  background: var(--conference-hero-start, #fffdfa);
+}
+
+.official-logo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* A warm light surface keeps the black lettering readable in dark mode. */
+.dark .site-logo--header,
+.dark .official-logo img {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background: var(--conference-hero-start, #fffdfa);
+}
+
 /* Custom utility styles for special behaviors */
 @utility container {
   width: 100%;

@@ -5,7 +5,13 @@ url: "/about/logo-and-poster/"
 
 ## Conference Logo
 
-The logo currently displayed is a temporary placeholder. The official ICALEPCS 2027 logo is coming soon!
+{{< figure src="../../img/logos/ICALEPCS2027_LOGO_WIDE.png" alt="ICALEPCS 2027 official logo" width="600" class="official-logo" >}}
+
+**Designed by [Asahi Shimbun Media Production](https://a-production.co.jp/)**
+
+We sincerely thank their design team for their contribution to ICALEPCS 2027.
+
+Download: [Horizontal logo (PNG)](../../img/logos/ICALEPCS2027_LOGO_WIDE.png) · [Square logo (PNG)](../../img/logos/ICALEPCS2027_LOGO_SQUARE.png)
 
 <!--
 The ICALEPCS 2027 logo is available for download in jpg format. Other formats exist. If necessary, please contact us.

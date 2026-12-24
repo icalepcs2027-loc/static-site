@@ -26,12 +26,10 @@ unsafe = true
 # logo_prefix / logo_suffix は文字ロゴ用です。
 logo_prefix = "ICALEPCS"
 logo_suffix = "2027"
-# 一時的にダミーロゴを使用。元画像: /img/logos/ICALEPCS2027_logo_box.png
-logo_image = "/img/logos/logo_box_dummy.png"
+logo_image = "/img/logos/ICALEPCS2027_LOGO_WIDE.png"
 # ヘッダー専用の横長ロゴ。省略時は logo_image を使用します。
-header_logo_image = "/img/logos/logo_box_dummy.png"
-# 元画像: /img/logos/ICALEPCS2027_logo_square.png
-favicon = "/img/logos/logo_square_dummy.png"
+header_logo_image = "/img/logos/ICALEPCS2027_LOGO_WIDE.png"
+favicon = "/img/logos/ICALEPCS2027_LOGO_SQUARE.png"
 
 # ---------------------------------------------------------------------------
 # 大会名・開催日時・連絡先 / Conference Details
