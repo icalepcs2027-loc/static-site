@@ -9,15 +9,7 @@ url: "/about/logo-and-poster/"
 
 **Designed by [Asahi Shimbun Media Production](https://a-production.co.jp/)**
 
-We sincerely thank their design team for their contribution to ICALEPCS 2027.
-
 Download: [Horizontal logo (PNG)](../../img/logos/ICALEPCS2027_LOGO_WIDE.png) · [Square logo (PNG)](../../img/logos/ICALEPCS2027_LOGO_SQUARE.png)
-
-<!--
-The ICALEPCS 2027 logo is available for download in jpg format. Other formats exist. If necessary, please contact us.
-{{< download-button url="/img/logos/ipac28_1200x608.png" label="Download Logo (PNG)" filename="ipac28_1200x608.png" theme="secondary" >}}
-
--->
 
 <!-- The official logo of the **19th International Particle Accelerator Conference (IPAC'28)** is designed to symbolize acceleration, circular collisions, and the national flag of Japan.
 
