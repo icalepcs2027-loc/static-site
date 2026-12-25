@@ -14,43 +14,47 @@ Applications will be accepted on a first-come, first-served basis starting **Jan
 
 |                                | [Platinum](#platinum-sponsor) | [Gold](#gold-sponsor) | [Silver](#silver-sponsor) | [Bronze](#bronze-sponsor) | [Exhibitor](#exhibitor) |
 | ------------------------------ | ----------------------------- | --------------------- | ------------------------- | ------------------------- | ----------------------- |
-| Booth Size                     | 6.0 × 2.5 m                   | 6.0 × 2.5 m           | 3.0 × 2.5 m               | 3.0 × 2.0 m               | 3.0 × 2.0 m             |
+| Booth Size                     | 6.0 × 2.4 m                   | 6.0 × 2.4 m           | 3.0 × 2.4 m               | 3.0 × 2.0 m               | 3.0 × 2.0 m             |
 | Logo on Conference Giveaways   | YES                           | YES                   | -                         | -                         | -                       |
 | Logo on Conference Signage     | Extra Large                   | Large                 | Normal                    | Normal                    | -                       |
 | Delegate Passes Included       | 4                             | 3                     | 2                         | 1                         | -                       |
-| Price                          | JPY 1,000,000                 | JPY 800,000           | JPY 400,000               | JPY 300,000               | JPY 200,000             |
+| Price                          | JPY 2,000,000                 | JPY 1,500,000         | JPY 800,000               | JPY 500,000               | JPY 250,000             |
 
 All package details are provisional and subject to change.
 
+![Exhibition booth dimensions and illustrative furniture layouts](../../img/exhibition_booth.png)
+
+**Note:** The tables, chairs, and other furnishings provided will differ from those shown in the illustration. Details have not yet been finalized.
+
 ### Platinum Sponsor
 
-Price: **JPY 1,000,000**
+Price: **JPY 2,000,000**
 
-- A spacious **6.0 × 2.5 m** exhibition booth in the most prominent location in **Yagura Plaza**, close to the plenary session venue (the same booth size as Gold).
+- A spacious **6.0 × 2.4 m** exhibition booth in the most prominent location in **Yagura Plaza**, close to the plenary session venue (the same booth size as Gold).
 - Your company logo on conference giveaways.
 - An extra-large company logo on on-site conference signage.
 - **4 delegate passes** included.
 
 ### Gold Sponsor
 
-Price: **JPY 800,000**
+Price: **JPY 1,500,000**
 
-- A spacious **6.0 × 2.5 m** exhibition booth near the center of **Yagura Plaza**, close to the plenary session venue (the same booth size as Platinum).
+- A spacious **6.0 × 2.4 m** exhibition booth near the center of **Yagura Plaza**, close to the plenary session venue (the same booth size as Platinum).
 - Your company logo on conference giveaways.
 - A large company logo on on-site conference signage.
 - **3 delegate passes** included.
 
 ### Silver Sponsor
 
-Price: **JPY 400,000**
+Price: **JPY 800,000**
 
-- A **3.0 × 2.5 m** exhibition booth in **Yagura Plaza**, close to the plenary session venue.
+- A **3.0 × 2.4 m** exhibition booth in **Yagura Plaza**, close to the plenary session venue.
 - A standard-size company logo on on-site conference signage.
 - **2 delegate passes** included.
 
 ### Bronze Sponsor
 
-Price: **JPY 300,000**
+Price: **JPY 500,000**
 
 - A **3.0 × 2.0 m** exhibition booth near the poster presentation area or in the entrance lobby.
 - A standard-size company logo on on-site conference signage.
@@ -58,7 +62,7 @@ Price: **JPY 300,000**
 
 ### Exhibitor
 
-Price: **JPY 200,000**
+Price: **JPY 250,000**
 
 - A **3.0 × 2.0 m** exhibition booth near the poster presentation area or in the entrance lobby.
 
