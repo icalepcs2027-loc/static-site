@@ -66,7 +66,23 @@ Price: **JPY 250,000**
 
 - A **3.0 × 2.0 m** exhibition booth near the poster presentation area or in the entrance lobby.
 
----
+## Payment
+
+The exhibition fee must be paid in full on or before **August 4, 2027 (JST)** by **bank transfer**.
+Applicants are responsible for all bank transfer charges.
+
+If full payment is not completed by the deadline, the application may be cancelled. In such cases, any amounts already paid will not be refunded.
+
+## Cancellation and Refund Policy
+
+All cancellation requests must be submitted by email to [contact@icalepcs2027.org](mailto:contact@icalepcs2027.org).
+
+| Cancellation date | Refund |
+| --- | --- |
+| On or before August 4, 2027 | 80% of the exhibition fee paid |
+| On or after August 5, 2027 | No refund |
+
+All dates and deadlines are based on **Japan Standard Time (JST)**.
 
 ## Exhibition Inquiries
 
