@@ -20,11 +20,19 @@ Applications will be accepted on a first-come, first-served basis starting **Jan
 | Delegate Passes Included       | 4                             | 3                     | 2                         | 1                         | -                       |
 | Price                          | JPY 2,000,000                 | JPY 1,500,000         | JPY 800,000               | JPY 500,000               | JPY 250,000             |
 
-All package details are provisional and subject to change.
+All package details and booth layouts are provisional and subject to change.
 
 ![Exhibition booth dimensions and illustrative furniture layouts](../../img/exhibition_booth.png)
 
 **Note:** The tables, chairs, and other furnishings provided will differ from those shown in the illustration. Details have not yet been finalized.
+
+## Planned floor layout
+
+[![First-floor exhibition layout showing booth locations](../../img/1st_floor_layout.png)](../../img/1st_floor_layout.png)
+
+The floor layout is provisional and subject to change.
+
+## Package Details
 
 ### Platinum Sponsor
 
