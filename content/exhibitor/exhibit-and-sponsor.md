@@ -18,6 +18,7 @@ Applications will be accepted on a first-come, first-served basis starting **Jan
 | Power Supply (AC 100 V)         | 30 A; AC 200 V also available | 20 A; AC 200 V also available | 20 A | 15 A | 15 A |
 | Logo on Conference Giveaways   | YES                           | YES                   | -                         | -                         | -                       |
 | Logo on Conference Signage     | Extra Large                   | Large                 | Normal                    | Normal                    | -                       |
+| Logo on Main Conference Banner (Yagura Plaza) | YES | - | - | - | - |
 | Delegate Passes Included       | 4                             | 3                     | 2                         | 1                         | -                       |
 | Price                          | JPY 2,000,000                 | JPY 1,500,000         | JPY 800,000               | JPY 500,000               | JPY 250,000             |
 
@@ -47,6 +48,7 @@ Price: **JPY 2,000,000**
 - AC 100 V and/or 200 V power supply, up to a combined maximum of **30 A** per booth.
 - Your company logo on conference giveaways.
 - An extra-large company logo on on-site conference signage.
+- Your company logo on the main conference banner displayed in Yagura Plaza.
 - **4 delegate passes** included.
 
 ### Gold Sponsor
@@ -72,7 +74,7 @@ Price: **JPY 800,000**
 
 Price: **JPY 500,000**
 
-- A **3.0 × 2.0 m** exhibition booth near the poster presentation area or in the entrance lobby.
+- A **3.0 × 2.0 m** exhibition booth near the poster presentation area.
 - AC 100 V power supply, up to **15 A** per booth.
 - A standard-size company logo on on-site conference signage.
 - **1 delegate pass** included.
@@ -81,7 +83,7 @@ Price: **JPY 500,000**
 
 Price: **JPY 250,000**
 
-- A **3.0 × 2.0 m** exhibition booth near the poster presentation area or in the entrance lobby.
+- A **3.0 × 2.0 m** exhibition booth near the poster presentation area.
 - AC 100 V power supply, up to **15 A** per booth.
 
 ## Payment
