@@ -25,4 +25,4 @@ The ICALEPCS 2027 logo is for conference-related communications only. For commer
 
 {{< poster-preview src="/img/logos/ICALEPCS_Poster_image.jpg" alt="ICALEPCS 2027 official conference poster" thumb_width="360px" >}}
 
-Download: [Poster (PDF)](../../img/logos/ICALEPCS_Poster_X4.pdf)
+Download: [ICALEPCS 2027 Official Poster (PDF)](../../img/logos/ICALEPCS_Poster_X4.pdf)
